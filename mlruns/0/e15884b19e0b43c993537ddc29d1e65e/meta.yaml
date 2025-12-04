@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/e15884b19e0b43c993537ddc29d1e65e/artifacts
+end_time: 1764833546356
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: e15884b19e0b43c993537ddc29d1e65e
+run_name: intelligent-cat-852
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764833546186
+status: 3
+tags: []
+user_id: MUBASHISR ARSALAN

@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/efa0253488314c98a242aa8c2f943bbc/artifacts
+end_time: 1764834530387
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: efa0253488314c98a242aa8c2f943bbc
+run_name: mysterious-chimp-610
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764834528827
+status: 4
+tags: []
+user_id: MUBASHISR ARSALAN
